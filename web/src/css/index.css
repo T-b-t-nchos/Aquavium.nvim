@@ -84,7 +84,7 @@ pre {
     position: absolute;
     inset: 0;
 
-    background: rgb( var(--aquavium10-rgb) / 40% );
+    background: color-mix(in srgb, var(--aquavium10) 30%, transparent);
     z-index: 1;
 }
 
