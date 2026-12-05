@@ -26,7 +26,7 @@ if (asciiLogo && asciiPre) {
             const scale = availableWidth / requiredWidth;
             const fontSize = Math.max(
                 MIN_FONT_SIZE,
-                BASE_FONT_SIZE * scale
+                BASE_FONT_SIZE * scale - 1
             );
 
             asciiPre.style.setProperty(
