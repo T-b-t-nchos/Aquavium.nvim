@@ -28,7 +28,15 @@
     <body>
         <main>
             <section class="hero">
-                <img class="hero-image" src="/assets/Great_Barrier_Reef_(GBR)_16.jpg" alt="A photo taken from a submersible in November 2007 at the Great Barrier Reef in Australia.">
+                <picture>
+                    <source srcset="/assets/Great_Barrier_Reef_(GBR)_16.avif" type="image/avif">
+                    <source srcset="/assets/Great_Barrier_Reef_(GBR)_16.webp" type="image/webp">
+                    <img
+                        class="hero-image"
+                        src="/assets/Great_Barrier_Reef_(GBR)_16.jpg"
+                        alt="A photo taken from a submersible in November 2007 at the Great Barrier Reef in Australia."
+                    >
+                </picture>
 
                 <div class="hero-overlay"></div>
 
