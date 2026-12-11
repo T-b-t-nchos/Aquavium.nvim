@@ -218,3 +218,7 @@ vim.opt.winborder = "rounded"
 ## 👥 貢献者 - Contributors -
 <sub>See here:</sub>  
 こちらをご覧ください:  **[🤝THANKS.md](./THANKS.md)**
+
+## ✨️ その他のカラースキーム - Other schemes -
+
+* [T-b-t-nchos/nothing.nvim](https://github.com/T-b-t-nchos/nothing.nvim) - Just one color. Nothing else. (Joke.)
