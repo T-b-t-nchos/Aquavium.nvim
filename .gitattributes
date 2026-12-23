@@ -1,1 +1,4 @@
 * text=auto eol=lf
+
+# Exclude website files from language statistics
+web/** -linguist-detectable
