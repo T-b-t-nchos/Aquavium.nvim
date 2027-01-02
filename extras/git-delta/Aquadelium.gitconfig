@@ -1,0 +1,35 @@
+[delta "aquadelium"]
+    dark = true
+    true-color = always
+
+    # General
+    zero-style = syntax
+    keep-plus-minus-markers = true
+
+    # File headers
+    file-style = "#63deff" bold
+    file-decoration-style = "#4fbee3" ul
+    file-added-label = "[+]"
+    file-modified-label = "[~]"
+    file-removed-label = "[-]"
+    file-renamed-label = "[→]"
+
+    # Commit
+    commit-style = "#938af8" bold
+    commit-decoration-style = "#938af8" box
+
+    # Line numbers
+    line-numbers = true
+    line-numbers-left-style = "#7b92ae"
+    line-numbers-right-style = "#7b92ae"
+    line-numbers-zero-style = "#7b92ae"
+
+    # Hunk headers
+    hunk-header-style = "#63deff" bold
+    hunk-header-decoration-style = "#4fbee3" box
+    hunk-header-file-style = "#4fbee3"
+    hunk-header-line-number-style = "#938af8"
+
+    # Whitespace
+    whitespace-error-style = "#cc0047" reverse
+
